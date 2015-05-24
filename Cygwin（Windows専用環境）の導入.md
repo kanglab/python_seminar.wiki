@@ -45,7 +45,7 @@ git --version
 python --version
 ssh
 ```
-図のようなレスポンスが帰ってくればインストール成功です
+図のようなレスポンスが帰ってくればインストール成功です（バージョンは別にそろってなくてもいいです）
 
 ![5](http://i.gyazo.com/d00ab82e2e1a3f14eb3cae8ba318254f.png)
 
